@@ -11,8 +11,8 @@
       // The config is built in init.js (project options come from /admin/projects.json).
       window.CMS_MANUAL_INIT = true;
     </script>
-    <!-- Vendored (MIT): update with `pnpm sveltia:update`, then test /admin locally. -->
-    <script src="./sveltia-cms.js"></script>
+    <!-- Sveltia CMS from unpkg, any 5.x release. A new major version needs a manual bump. -->
+    <script src="https://unpkg.com/@sveltia/cms@5/dist/sveltia-cms.js"></script>
     <script type="module" src="./init.js"></script>
   </body>
 </html>
