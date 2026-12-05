@@ -142,6 +142,7 @@ components:
 # Design System: LukeZ
 
 <!-- impeccable:design-map -->
+
 Name: LukeZ
 Colors: primary: label oklch(75.053% 0.17907 58.273); neutral: steel-0 oklch(13.5% 0.004 250); primary: label-hover oklch(80.357% 0.16873 73.344); primary: label-ink oklch(22% 0.045 58) (+8 more in the sidecar)
 Fonts: Archivo Variable (display, headline, title, label-strip, plate, body, body-lead); JetBrains Mono (stamp)
@@ -149,18 +150,19 @@ Spacing: drawer-gap 0.5rem, cabinet-pad 0.75rem, gutter 1.5rem, gutter-mobile 1r
 Radius: label 1px, plate 2px, drawer 3px, avatar 4px, cabinet 6px
 North Star: "The Parts Cabinet"
 Rules:
+
 - The Label Tape Rule. Orange appears as a material (filled tape, outlined tape, a 2px ring, a selection fill) or as link text.
 - The Printed Ink Rule. Anything set on orange uses `label-ink`; anything set on steel uses the `ink` steps.
 - The Width Axis Rule. Hierarchy is set by weight and width together.
 - The Stamping Die Rule. Monospace is reserved for codes and numbers that are stamped onto the furniture: part numbers, counts, locale codes.
 - The Pressed Steel Rule. Depth comes from inset highlights, a pressed lip and recesses.
-Elevation:
+  Elevation:
 - Cabinet body: inset 0 1px 0 var(--steel-3), 0 24px 48px -24px oklch(0% 0 0 / 0.7)
 - Drawer front at rest: inset 0 1px 0 var(--steel-hi), inset 0 -5px 0 var(--steel-1), 0 2px 3px oklch(0% 0 0 / 0.35)
 - Drawer pulled (adds 0 -6px 0 -2px var(--steel-0), 0 10px 18px -6px oklch(0% 0 0 / 0.6)): the gap opening above the drawer and a deeper drop as it comes out 4px.
 - Pull handle: inset 0 2px 2px oklch(0% 0 0 / 0.6)
 - Tray interior: inset 0 8px 12px -8px oklch(0% 0 0 / 0.7)
-Don't:
+  Don't:
 - Don't add a light theme.
 - Don't fill a label strip with any color but `label`, or set `ink` on it.
 - Don't use JetBrains Mono for prose, headings or buttons.
@@ -168,8 +170,8 @@ Don't:
 - Don't introduce glass, blur or translucent panels.
 - Don't round corners past 6px or use pill shapes.
 - Don't add a second accent color or tint sections with orange.
-Do:
+  Do:
 - Do put every project in a drawer with a label strip and a stamped `LZ-NN` part number.
 - Do mark state with the label itself: solid for maintained, hollow for dormant.
 - (+4 more)
-Full: .impeccable/design-full.md (read a section when you need its detail)
+  Full: .impeccable/design-full.md (read a section when you need its detail)
