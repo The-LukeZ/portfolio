@@ -157,3 +157,7 @@ projects:
   - id: svelte-dnd
     title: svelte-dnd
     description: Drag and Drop für Svelte 5, veröffentlicht als @lukez/svelte-dnd. Ein Hard Fork von Isaac Hagoels svelte-dnd-action. Darunter dieselbe Engine (Touch, Tastatur, Screenreader, verschachtelte Zonen, iframes und Popups), dazu eine Docs-Seite mit Live-Demos und generierter API-Referenz.
+
+  - id: unsalted
+    title: Unsalted
+    description: Ein lokaler Musikplayer für Android ohne Werbung, ohne Bloat und ohne Netzwerk-Zugriff. Gebaut mit Kotlin, Jetpack Compose, Media3 (ExoPlayer) und Room. Bietet einen von Spotify inspirierten Player, eine Warteschlange, einen schnell erreichbaren Equalizer sowie sicheres Bearbeiten von Tags und Covern direkt in den Dateien über JAudioTagger.

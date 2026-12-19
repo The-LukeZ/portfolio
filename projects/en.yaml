@@ -246,3 +246,9 @@ projects:
     description: Drag and drop for Svelte 5, published as @lukez/svelte-dnd. A hard fork of Isaac Hagoel's svelte-dnd-action. Same engine underneath (touch, keyboard, screen readers, nested zones, iframes and popups), plus a docs site with live demos and a generated API reference.
     link: https://svelte-dnd.thelukez.com
     tags: [libraries]
+
+  - id: unsalted
+    title: Unsalted
+    description: A local music player for Android with no ads, no bloat and no network access. Built with Kotlin, Jetpack Compose, Media3 (ExoPlayer), and Room. Offers a Spotify-inspired player, a queue, an easily accessible equalizer, and secure editing of tags and cover art directly within the files via JAudioTagger.
+    link: https://unsalted.thelukez.com
+    tags: [other]
