@@ -2,10 +2,10 @@
 title: 'Building Unsalted: A No-Nonsense Local Music Player for Android'
 date: 2026-12-19T15:03:00+01:00
 summary: How I built Unsalted, an offline-only Android music player, with Claude Code and Antigravity to replace Xiaomi's ad-ridden stock player and fix Spotify's disappearing queue history.
-project: ''
+project: unsalted
 image: null
 draft: false
-updated: 2026-12-19T15:11:24+01:00
+updated: 2026-12-19T15:11:48+01:00
 ---
 
 I have a bunch of music stored locally on my phone and just wanted to "hit play". The built-in Xiaomi Music player made that harder than it should be. It's packed with ads, bloated with stuff I don't need, and the UI is a pain to use.
