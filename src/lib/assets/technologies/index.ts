@@ -10,6 +10,11 @@ import Postgres from "./Postgres.svelte";
 import Astro from "./Astro.svelte";
 import Workers from "./Workers.svelte";
 import SQLite from "./SQLite.svelte";
+import Bun from "./Bun.svelte";
+import Go from "./Go.svelte";
+import Hono from "./Hono.svelte";
+import Kotlin from "./Kotlin.svelte";
+import Rust from "./Rust.svelte";
 
 export {
   Supabase,
@@ -24,4 +29,9 @@ export {
   Astro,
   Workers,
   SQLite,
+  Bun,
+  Go,
+  Hono,
+  Kotlin,
+  Rust,
 };
