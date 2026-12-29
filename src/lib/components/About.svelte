@@ -42,7 +42,7 @@
     <h2 id="about-title">{m["about.title"]()}</h2>
     <p class="selectable">
       {@html m["about.description"]({
-        age: "21",
+        age: "22",
       })}
     </p>
 

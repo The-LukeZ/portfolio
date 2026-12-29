@@ -16,7 +16,7 @@ Recruiters and employers are not a primary audience.
 
 ## Product Purpose
 
-The personal homepage of LukeZ, a 21-year-old developer from Germany (IT specialist apprentice since August 2025). It shows who he is, what he builds, and where to find him. Success: a visitor understands within seconds that this is a prolific builder of useful tools, sees the flagship projects first, and can still browse the long tail without being overwhelmed.
+The personal homepage of LukeZ, a 22-year-old developer from Germany (IT specialist apprentice since August 2025). It shows who he is, what he builds, and where to find him. Success: a visitor understands within seconds that this is a prolific builder of useful tools, sees the flagship projects first, and can still browse the long tail without being overwhelmed.
 
 ## Positioning
 
