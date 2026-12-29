@@ -5,7 +5,7 @@ summary: SupportMail now uses collapsibles, overflow menus and allows filtering 
 project: supportmail
 image: null
 draft: false
-updated: ''
+updated: 2026-12-29T18:32:59+01:00
 ---
 
 ### Ticket forms
@@ -18,7 +18,7 @@ updated: ''
 
 - Timeout, Kick, Ban and the other actions are now in the **⋯** menu. The dropdown on older reports still works.
 - Report cards now link PDFs and other files that aren't images or videos. Staff couldn't see those on the card before.
-- The report limits you set are finally used. Until now, every server was stuck on the defaults (1 open report per user, 5 created by a user, 20 per server) because of a typo. If you ever changed yours, check that the numbers still make sense.
+- The report limits you set are finally used. Until now, every server was stuck on the defaults (1 open report per user, 5 created by a user, 20 per server) because of a typo.
 
 ### Dashboard
 
